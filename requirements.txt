@@ -8,9 +8,8 @@ scikit-learn>=1.3.0
 diffprivlib>=0.6.4
 
 # Person 3 — DP-SGD (Abadi et al., 2016)
-# Uncomment if Person 3 uses PyTorch + Opacus:
-# torch>=2.1.0
-# opacus>=1.4.0
+torch>=2.1.0
+opacus>=1.4.0
 
 # Person 4 — Visualization & Live Demo
 matplotlib>=3.8.0
