@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "dataset": "framingham",
+    "is_synthetic": false,
+    "raw_rows": 4240,
+    "clean_rows": 3658,
+    "dropped_rows": 582,
+    "columns": [
+      "male",
+      "age",
+      "totChol",
+      "sysBP",
+      "BMI",
+      "glucose",
+      "TenYearCHD"
+    ]
+  },
+  "raw_statistics": {
+    "mean_age_all": 49.551941,
+    "mean_age_chd": 54.278276,
+    "chd_prevalence": 0.152269,
+    "chd_count": 557,
+    "mean_cholesterol": 236.847731,
+    "mean_sys_bp": 132.370558,
+    "age_histogram": {
+      "bins": [
+        "30-39",
+        "40-49",
+        "50-59",
+        "60-69",
+        "70+"
+      ],
+      "counts": [
+        481,
+        1438,
+        1143,
+        595,
+        1
+      ]
+    }
+  },
+  "linkage_attack": {
+    "quasi_identifiers": [
+      "age",
+      "male",
+      "sysBP",
+      "totChol"
+    ],
+    "unique_records_count": 3635,
+    "unique_records_pct": 99.37,
+    "k_anonymity_distribution": {
+      "k_eq_1": 3635,
+      "k_2_to_4": 23,
+      "k_ge_5": 0
+    },
+    "progressive_qid_risk": [
+      {
+        "qids": [
+          "age"
+        ],
+        "unique_count": 2,
+        "unique_pct": 0.05
+      },
+      {
+        "qids": [
+          "age",
+          "male"
+        ],
+        "unique_count": 2,
+        "unique_pct": 0.05
+      },
+      {
+        "qids": [
+          "age",
+          "male",
+          "sysBP"
+        ],
+        "unique_count": 2005,
+        "unique_pct": 54.81
+      },
+      {
+        "qids": [
+          "age",
+          "male",
+          "sysBP",
+          "totChol"
+        ],
+        "unique_count": 3635,
+        "unique_pct": 99.37
+      }
+    ],
+    "chd_patients_reidentified_count": 552,
+    "chd_patients_reidentified_pct": 99.1,
+    "sample_vulnerable_records": [
+      {
+        "record_index": 3,
+        "age": 61,
+        "male": 0,
+        "sysBP": 150.0,
+        "totChol": 225.0,
+        "exposed_TenYearCHD": 1
+      },
+      {
+        "record_index": 6,
+        "age": 63,
+        "male": 0,
+        "sysBP": 138.0,
+        "totChol": 205.0,
+        "exposed_TenYearCHD": 1
+      },
+      {
+        "record_index": 14,
+        "age": 38,
+        "male": 0,
+        "sysBP": 140.0,
+        "totChol": 221.0,
+        "exposed_TenYearCHD": 1
+      },
+      {
+        "record_index": 16,
+        "age": 46,
+        "male": 0,
+        "sysBP": 112.0,
+        "totChol": 291.0,
+        "exposed_TenYearCHD": 1
+      },
+      {
+        "record_index": 23,
+        "age": 47,
+        "male": 1,
+        "sysBP": 102.0,
+        "totChol": 294.0,
+        "exposed_TenYearCHD": 1
+      }
+    ]
+  }
+}
