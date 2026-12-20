@@ -2,7 +2,7 @@
 numpy>=1.26.0
 pandas>=2.1.0
 scipy>=1.11.0
-scikit-learn>=1.3.0
+scikit-learn>=1.3.0,<1.8  # diffprivlib 0.6.x imports sklearn.utils.extmath.stable_cumsum (removed in 1.8)
 
 # Person 2 — Statistical Differential Privacy
 diffprivlib>=0.6.4
